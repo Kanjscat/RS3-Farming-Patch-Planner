@@ -1,0 +1,15 @@
+{
+  "name": "Farming Patch Planner",
+  "version": "1.0.0",
+  "hasRibbonIcon": true,
+  "hasSettingsIcon": true,
+  "requiredDependencies": {
+    "prettyui": 6398181
+  },
+  "optionalDependencies": {},
+  "requiredPermissions": [],
+  "optionalPermissions": [
+    "chatAccess",
+    "trackingAccess"
+  ]
+}
