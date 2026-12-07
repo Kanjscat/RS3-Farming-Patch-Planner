@@ -8,9 +8,8 @@ Smart Seed Checklist: Supports By Level, Auto (Bank), Auto (Inv Only), and Profi
 Floating Current Step Box: Shows teleport gear/lodestone icons, up to 3 seed/sapling slots per stop, live tile GPS directions, and protection payments.
 Auto Setup & Gear Sync: Detects quests, buildable cactus patches (Menaphos and Anachronia), teleport items, farming outfits, and Bank Presets (#1–#18) per character in PersistentDB.
 Spots & NPC Buy Guide: Compares NPC shop prices against GE prices with one-click world-map shop markers and optional GE Price Library (gepl) live price support.
-Support / Donate
 
-If you find this plugin helpful and want to support development:
-
+Community & Support
+Discord (feedback & bug reports): https://discord.com/invite/P7Wv5WBw5b
 Ko-fi: https://ko-fi.com/kanjs
 Patreon: https://www.patreon.com/cw/Kanjscat
